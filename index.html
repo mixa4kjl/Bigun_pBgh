@@ -21,11 +21,11 @@
       --gold-bright: #ffd700;
       --gold-glow: rgba(245, 197, 24, 0.45);
       --tox-green: #39ff14;
-      --bg-page: #f4f1ee;
-      --bg-card: rgba(255, 255, 255, 0.82);
-      --text-main: #1f1f1f;
-      --text-dim: #6b6b6b;
-      --border-subtle: rgba(0, 0, 0, 0.08);
+      --bg-page: #3a3a3a;
+      --bg-card: rgba(70, 70, 70, 0.82);
+      --text-main: #f0f0f0;
+      --text-dim: #b0b0b0;
+      --border-subtle: rgba(255, 255, 255, 0.08);
     }
 
     @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800;900&family=Russo+One&family=Montserrat:wght@400;500;600;700&display=swap');
@@ -47,10 +47,10 @@
       position: relative;
       min-height: 100vh;
       background-image:
-        radial-gradient(ellipse at 50% -10%, rgba(255, 255, 255, 0.9) 0%, transparent 55%),
-        radial-gradient(ellipse at 100% 100%, rgba(255, 220, 220, 0.45) 0%, transparent 55%),
-        radial-gradient(ellipse at 0% 90%, rgba(255, 230, 230, 0.35) 0%, transparent 50%),
-        linear-gradient(160deg, #faf8f6 0%, #f1ece8 45%, #f8f4f2 100%);
+        radial-gradient(ellipse at 50% -10%, rgba(90, 90, 90, 0.9) 0%, transparent 55%),
+        radial-gradient(ellipse at 100% 100%, rgba(80, 60, 60, 0.45) 0%, transparent 55%),
+        radial-gradient(ellipse at 0% 90%, rgba(80, 60, 60, 0.35) 0%, transparent 50%),
+        linear-gradient(160deg, #4a4a4a 0%, #3a3a3a 45%, #424242 100%);
     }
 
     /* === CANVAS BACKGROUND === */
@@ -93,7 +93,7 @@
       background: var(--bg-card);
       backdrop-filter: blur(22px);
       -webkit-backdrop-filter: blur(22px);
-      border: 1px solid rgba(0, 0, 0, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 28px;
       padding: 20px 20px 26px;
       position: relative;
@@ -102,9 +102,9 @@
       transform-style: preserve-3d;
       will-change: transform;
       box-shadow:
-        0 12px 40px rgba(0, 0, 0, 0.12),
-        0 2px 8px rgba(0, 0, 0, 0.06),
-        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+        0 12px 40px rgba(0, 0, 0, 0.35),
+        0 2px 8px rgba(0, 0, 0, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
     }
 
     .card::before {
@@ -166,15 +166,15 @@
       text-transform: uppercase;
       letter-spacing: 2px;
       text-align: center;
-      color: #b71c1c;
-      text-shadow: 0 1px 0 rgba(255,255,255,0.8), 0 2px 10px rgba(198, 40, 40, 0.18);
+      color: #ff6b6b;
+      text-shadow: 0 1px 0 rgba(0,0,0,0.5), 0 2px 10px rgba(198, 40, 40, 0.35);
       margin-bottom: 8px;
       line-height: 1.15;
     }
 
     .shop-title .highlight {
       color: var(--gold);
-      text-shadow: 0 1px 0 rgba(255,255,255,0.8), 0 2px 12px rgba(245, 197, 24, 0.45);
+      text-shadow: 0 1px 0 rgba(0,0,0,0.5), 0 2px 12px rgba(245, 197, 24, 0.55);
     }
 
     .subtitle {
@@ -187,7 +187,7 @@
     }
 
     .subtitle .accent {
-      color: #b71c1c;
+      color: #ff8a80;
       font-weight: 700;
     }
 
@@ -201,13 +201,13 @@
     }
 
     .stat-card {
-      background: rgba(255, 255, 255, 0.65);
-      border: 1px solid rgba(0, 0, 0, 0.07);
+      background: rgba(90, 90, 90, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.08);
       border-radius: 14px;
       padding: 12px 6px;
       text-align: center;
       position: relative;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
     }
 
     .stat-icon {
@@ -221,7 +221,7 @@
       font-family: 'Orbitron', sans-serif;
       font-size: 14px;
       font-weight: 800;
-      color: #b71c1c;
+      color: #ff6b6b;
       margin-bottom: 3px;
     }
 
@@ -345,17 +345,17 @@
 
     /* --- Pink Button --- */
     .btn-pink {
-      background: linear-gradient(135deg, #ffd6dc, #ffbcc6);
-      border-color: #ffb0bc;
+      background: linear-gradient(135deg, #c9a0a8, #b98a94);
+      border-color: #d4a8b2;
       box-shadow: 0 4px 14px rgba(255, 160, 175, 0.25);
     }
     .btn-pink .btn-icon {
-      background: rgba(255, 255, 255, 0.75);
-      color: #b71c1c;
-      border: 1px solid rgba(183, 28, 28, 0.15);
+      background: rgba(255, 255, 255, 0.35);
+      color: #5a1a1a;
+      border: 1px solid rgba(90, 26, 26, 0.15);
     }
-    .btn-pink .btn-title { color: #3a0000; }
-    .btn-pink .btn-sub { color: #3a0000; opacity: 0.8; }
+    .btn-pink .btn-title { color: #2a0000; }
+    .btn-pink .btn-sub { color: #2a0000; opacity: 0.8; }
 
     /* --- Secondary Buttons (dark, like reference) --- */
     .btn-secondary {
@@ -421,14 +421,14 @@
       margin-top: 18px;
     }
     .social-row a {
-      color: #4a4a4a;
+      color: #b0b0b0;
       transition: color 0.3s ease, transform 0.3s ease;
       display: flex;
       align-items: center;
       justify-content: center;
     }
     .social-row a:hover {
-      color: #b71c1c;
+      color: #ff6b6b;
       transform: translateY(-2px);
     }
     .social-row svg {
@@ -442,10 +442,10 @@
       margin-top: 20px;
       text-align: center;
       padding-top: 16px;
-      border-top: 1px solid rgba(0, 0, 0, 0.06);
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
       transform: translateZ(5px);
     }
-    .footer-text { font-size: 9px; color: rgba(0, 0, 0, 0.35); }
+    .footer-text { font-size: 9px; color: rgba(255, 255, 255, 0.45); }
 
     @media (max-width: 380px) {
       .card { padding: 16px 14px 18px; }
